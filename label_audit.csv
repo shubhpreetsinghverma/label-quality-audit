@@ -1,0 +1,161 @@
+image_id,labels_given,house_rule_label,model_suggestion,model_confidence,final_label,action,reason
+patch_0003,A=stain;B=stain;C=,stain,broken_end,0.553,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 44 grey levels darker than the cloth"
+patch_0004,A=ok;B=broken_end;C=,ok,ok,0.843,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0005,A=stain;B=ok;C=,stain,ok,0.81,ok,relabelled,"Relabelled by eye. Picture shows: only normal weave and lighting, no mark"
+patch_0006,A=broken_end;B=slub;C=,broken_end,slub,0.885,slub,relabelled,Relabelled by eye. Picture shows: short bright horizontal streak
+patch_0007,A=stain;B=stain;C=,stain,ok,0.448,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 13 grey levels darker than the cloth"
+patch_0008,A=slub;B=broken_end;C=,slub,slub,0.89,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0016,A=ok;B=ok;C=,ok,not scored,,,removed,"Unusable frame: almost completely black (mean brightness about 4 of 255), no cloth visible"
+patch_0027,A=stain;B=ok;C=,stain,ok,0.796,ok,relabelled,"Relabelled by eye. Picture shows: only normal weave and lighting, no mark"
+patch_0028,A=stain;B=stain;C=,stain,ok,0.689,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 12 grey levels darker than the cloth"
+patch_0037,A=hole;B=ok;C=,hole,hole,0.864,hole,kept,"Label is right. Picture shows: small, very dark spot (darkest pixel 30) with a sharp ragged edge"
+patch_0040,A=ok;B=stain;C=,ok,ok,0.78,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0042,A=hole;B=ok;C=,hole,hole,0.504,hole,kept,"Label is right. Picture shows: small, very dark spot (darkest pixel 16) with a sharp ragged edge"
+patch_0043,A=ok;B=slub;C=,ok,ok,0.786,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0047,A=stain;B=ok;C=,stain,stain,0.745,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 29 grey levels darker than the cloth"
+patch_0049,A=ok;B=ok;C=,ok,not scored,,,removed,"Same pixels as gold_018 in the gold set, so training on it would leak the test"
+patch_0050,A=ok;B=ok;C=,ok,ok,0.781,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0053,A=stain;B=stain;C=,stain,ok,0.673,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 14 grey levels darker than the cloth"
+patch_0055,A=ok;B=hole;C=,ok,ok,0.809,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0056,A=ok;B=stain;C=,ok,stain,0.779,stain,relabelled,"Relabelled by eye. Picture shows: soft dark area with fading edges, 35 grey levels darker than the cloth"
+patch_0057,A=hole;B=stain;C=,hole,hole,0.858,hole,kept,"Label is right. Picture shows: small, very dark spot (darkest pixel 12) with a sharp ragged edge"
+patch_0066,A=slub;B=ok;C=,slub,ok,0.627,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0091,A=stain;B=stain;C=,stain,ok,0.475,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 15 grey levels darker than the cloth"
+patch_0102,A=ok;B=ok;C=,ok,not scored,,,removed,"Unusable frame: almost completely black (mean brightness about 4 of 255), no cloth visible"
+patch_0105,A=ok;B=stain;C=,ok,ok,0.753,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0106,A=ok;B=stain;C=,ok,ok,0.808,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0128,A=slub;B=broken_end;C=,slub,broken_end,0.796,broken_end,relabelled,Relabelled by eye. Picture shows: thin dark vertical line
+patch_0134,A=stain;B=ok;C=,stain,ok,0.632,ok,relabelled,"Relabelled by eye. Picture shows: only normal weave and lighting, no mark"
+patch_0140,A=ok;B=ok;C=,ok,ok,0.417,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0142,A=broken_end;B=broken_end;C=,broken_end,broken_end,0.452,broken_end,kept,Label is right. Picture shows: thin dark vertical line
+patch_0145,A=ok;B=hole;C=,ok,not scored,,,removed,"Same pixels as gold_019 in the gold set, so training on it would leak the test"
+patch_0146,A=ok;B=ok;C=,ok,not scored,,,removed,"Same pixels as gold_052 in the gold set, so training on it would leak the test"
+patch_0158,A=ok;B=ok;C=ok,ok,not scored,,,removed,"Unusable frame: almost completely black (mean brightness about 4 of 255), no cloth visible"
+patch_0159,A=slub;B=slub;C=broken_end,slub,slub,0.767,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0162,A=stain;B=ok;C=ok,ok,ok,0.655,stain,relabelled,"Relabelled by eye. Picture shows: soft dark area with fading edges, 17 grey levels darker than the cloth"
+patch_0169,A=slub;B=slub;C=broken_end,slub,slub,0.829,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0171,A=slub;B=stain;C=slub,slub,slub,0.793,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0174,A=hole;B=stain;C=ok,hole,stain,0.795,stain,relabelled,"Relabelled by eye. Picture shows: soft dark area with fading edges, 35 grey levels darker than the cloth"
+patch_0177,A=slub;B=broken_end;C=broken_end,broken_end,broken_end,0.952,broken_end,kept,Label is right. Picture shows: thin dark vertical line
+patch_0178,A=hole;B=stain;C=stain,stain,stain,0.78,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 40 grey levels darker than the cloth"
+patch_0179,A=hole;B=hole;C=stain,hole,hole,0.802,hole,kept,"Label is right. Picture shows: small, very dark spot (darkest pixel 43) with a sharp ragged edge"
+patch_0180,A=ok;B=hole;C=ok,ok,ok,0.762,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0183,A=ok;B=broken_end;C=ok,ok,ok,0.657,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0188,A=ok;B=hole;C=ok,ok,ok,0.73,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0189,A=broken_end;B=slub;C=slub,slub,slub,0.884,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0203,A=hole;B=broken_end;C=hole,hole,hole,0.783,hole,kept,"Label is right. Picture shows: small, very dark spot (darkest pixel 17) with a sharp ragged edge"
+patch_0206,A=stain;B=stain;C=ok,stain,ok,0.48,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 15 grey levels darker than the cloth"
+patch_0207,A=ok;B=slub;C=ok,ok,ok,0.705,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0216,A=slub;B=ok;C=slub,slub,slub,0.625,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0221,A=stain;B=hole;C=ok,stain,ok,0.75,ok,relabelled,"Relabelled by eye. Picture shows: only normal weave and lighting, no mark"
+patch_0222,A=broken_end;B=hole;C=broken_end,broken_end,broken_end,0.932,broken_end,kept,Label is right. Picture shows: thin dark vertical line
+patch_0223,A=stain;B=stain;C=ok,stain,ok,0.527,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 13 grey levels darker than the cloth"
+patch_0230,A=slub;B=hole;C=slub,slub,slub,0.53,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0235,A=stain;B=ok;C=ok,ok,stain,0.62,stain,relabelled,"Relabelled by eye. Picture shows: soft dark area with fading edges, 29 grey levels darker than the cloth"
+patch_0237,A=ok;B=hole;C=ok,ok,ok,0.749,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0240,A=stain;B=stain;C=ok,stain,ok,0.741,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 13 grey levels darker than the cloth"
+patch_0242,A=stain;B=stain;C=ok,stain,slub,0.504,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 15 grey levels darker than the cloth"
+patch_0244,A=stain;B=stain;C=ok,stain,stain,0.508,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 16 grey levels darker than the cloth"
+patch_0246,A=broken_end;B=ok;C=broken_end,broken_end,broken_end,0.74,broken_end,kept,Label is right. Picture shows: thin dark vertical line
+patch_0255,A=slub;B=slub;C=slub,slub,ok,0.718,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0256,A=slub;B=stain;C=slub,slub,slub,0.656,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0261,A=hole;B=hole;C=hole,hole,not scored,,,removed,"Same pixels as gold_053 in the gold set, so training on it would leak the test"
+patch_0266,A=broken_end;B=broken_end;C=slub,broken_end,broken_end,0.529,broken_end,kept,Label is right. Picture shows: thin dark vertical line
+patch_0275,A=hole;B=stain;C=stain,stain,hole,0.705,hole,relabelled,"Relabelled by eye. Picture shows: small, very dark spot (darkest pixel 23) with a sharp ragged edge"
+patch_0276,A=ok;B=slub;C=ok,ok,ok,0.826,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0277,A=ok;B=stain;C=ok,ok,ok,0.593,stain,relabelled,"Relabelled by eye. Picture shows: soft dark area with fading edges, 14 grey levels darker than the cloth"
+patch_0282,A=stain;B=ok;C=ok,ok,ok,0.82,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0285,A=ok;B=ok;C=ok,ok,not scored,,,removed,"Same pixels as gold_077 in the gold set, so training on it would leak the test"
+patch_0288,A=stain;B=stain;C=ok,stain,ok,0.537,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 17 grey levels darker than the cloth"
+patch_0290,A=slub;B=hole;C=slub,slub,slub,0.491,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0294,A=stain;B=slub;C=stain,stain,stain,0.794,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 33 grey levels darker than the cloth"
+patch_0299,A=stain;B=hole;C=stain,stain,stain,0.892,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 32 grey levels darker than the cloth"
+patch_0301,A=stain;B=;C=slub,stain,stain,0.41,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0302,A=ok;B=;C=stain,ok,stain,0.73,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 36 grey levels darker than the cloth"
+patch_0303,A=ok;B=;C=stain,ok,ok,0.846,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0304,A=ok;B=;C=stain,ok,ok,0.679,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0305,A=stain;B=;C=ok,stain,ok,0.75,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0306,A=broken_end;B=;C=stain,broken_end,stain,0.647,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 31 grey levels darker than the cloth"
+patch_0307,A=ok;B=;C=broken_end,ok,ok,0.377,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0309,A=stain;B=;C=ok,stain,ok,0.678,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0311,A=broken_end;B=;C=stain,broken_end,stain,0.822,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 34 grey levels darker than the cloth"
+patch_0312,A=ok;B=;C=broken_end,ok,broken_end,0.405,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0313,A=hole;B=;C=ok,hole,ok,0.831,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0314,A=broken_end;B=;C=hole,broken_end,hole,0.674,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 33) with a sharp ragged edge"
+patch_0316,A=stain;B=;C=broken_end,stain,broken_end,0.896,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0317,A=ok;B=;C=stain,ok,stain,0.569,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 27 grey levels darker than the cloth"
+patch_0318,A=slub;B=;C=ok,slub,ok,0.774,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0319,A=hole;B=;C=slub,hole,slub,0.729,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0320,A=slub;B=;C=hole,slub,hole,0.971,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 12) with a sharp ragged edge"
+patch_0321,A=ok;B=;C=slub,ok,slub,0.671,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0323,A=hole;B=;C=ok,hole,ok,0.799,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0325,A=ok;B=;C=hole,ok,hole,0.736,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 19) with a sharp ragged edge"
+patch_0326,A=stain;B=;C=ok,stain,ok,0.728,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0327,A=ok;B=;C=stain,ok,stain,0.622,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 28 grey levels darker than the cloth"
+patch_0328,A=stain;B=;C=ok,stain,ok,0.818,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0329,A=ok;B=;C=stain,ok,stain,0.931,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 37 grey levels darker than the cloth"
+patch_0332,A=broken_end;B=;C=ok,broken_end,ok,0.877,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0333,A=ok;B=;C=broken_end,ok,broken_end,0.892,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0334,A=hole;B=;C=ok,hole,ok,0.813,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0335,A=stain;B=;C=hole,stain,hole,0.756,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 2) with a sharp ragged edge"
+patch_0336,A=stain;B=;C=ok,stain,ok,0.801,ok,relabelled,"Relabelled by eye. Picture shows: only normal weave and lighting, no mark"
+patch_0337,A=slub;B=;C=stain,slub,ok,0.553,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 18 grey levels darker than the cloth"
+patch_0338,A=stain;B=;C=broken_end,stain,slub,0.733,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0339,A=broken_end;B=;C=stain,broken_end,stain,0.858,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 27 grey levels darker than the cloth"
+patch_0340,A=hole;B=;C=broken_end,hole,ok,0.556,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0341,A=broken_end;B=;C=hole,broken_end,hole,0.675,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 27) with a sharp ragged edge"
+patch_0342,A=stain;B=;C=broken_end,stain,broken_end,0.918,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0345,A=ok;B=;C=stain,ok,stain,0.918,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 29 grey levels darker than the cloth"
+patch_0348,A=broken_end;B=;C=ok,broken_end,ok,0.789,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0349,A=ok;B=;C=broken_end,ok,broken_end,0.598,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0351,A=broken_end;B=;C=ok,broken_end,ok,0.745,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0352,A=hole;B=;C=broken_end,hole,broken_end,0.386,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0353,A=slub;B=;C=hole,slub,hole,0.791,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 36) with a sharp ragged edge"
+patch_0354,A=ok;B=;C=slub,ok,slub,0.929,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0355,A=slub;B=;C=ok,slub,ok,0.834,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0356,A=ok;B=;C=slub,ok,ok,0.335,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0357,A=stain;B=;C=ok,stain,ok,0.803,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0359,A=stain;B=;C=ok,stain,ok,0.647,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 15 grey levels darker than the cloth"
+patch_0360,A=broken_end;B=;C=ok,broken_end,ok,0.799,ok,relabelled,"Relabelled by eye. Picture shows: only normal weave and lighting, no mark"
+patch_0361,A=slub;B=;C=broken_end,slub,broken_end,0.704,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0362,A=stain;B=;C=slub,stain,ok,0.855,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0363,A=broken_end;B=;C=ok,broken_end,ok,0.752,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 12 grey levels darker than the cloth"
+patch_0364,A=ok;B=;C=slub,ok,slub,0.905,slub,relabelled,Relabelled by eye. Picture shows: short bright horizontal streak
+patch_0366,A=stain;B=;C=ok,stain,ok,0.755,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0367,A=broken_end;B=;C=stain,broken_end,stain,0.955,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 35 grey levels darker than the cloth"
+patch_0368,A=slub;B=;C=broken_end,slub,broken_end,0.887,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0369,A=ok;B=;C=slub,ok,slub,0.955,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0370,A=broken_end;B=;C=ok,broken_end,ok,0.885,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0371,A=hole;B=;C=broken_end,hole,ok,0.536,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0372,A=ok;B=;C=hole,ok,hole,0.787,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 12) with a sharp ragged edge"
+patch_0373,A=broken_end;B=;C=ok,broken_end,ok,0.815,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0374,A=stain;B=;C=broken_end,stain,broken_end,0.842,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0375,A=hole;B=;C=stain,hole,stain,0.708,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 39 grey levels darker than the cloth"
+patch_0376,A=broken_end;B=;C=hole,broken_end,hole,0.537,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 39) with a sharp ragged edge"
+patch_0377,A=hole;B=;C=broken_end,hole,broken_end,0.604,broken_end,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: thin dark vertical line
+patch_0378,A=slub;B=;C=hole,slub,hole,0.642,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 44) with a sharp ragged edge"
+patch_0379,A=stain;B=;C=slub,stain,slub,0.958,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0381,A=ok;B=;C=ok,ok,ok,0.714,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 14 grey levels darker than the cloth"
+patch_0382,A=slub;B=;C=ok,slub,ok,0.733,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0383,A=stain;B=;C=slub,stain,slub,0.652,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0384,A=ok;B=;C=stain,ok,stain,0.815,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 27 grey levels darker than the cloth"
+patch_0386,A=hole;B=;C=ok,hole,ok,0.856,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0387,A=stain;B=;C=hole,stain,hole,0.656,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 16) with a sharp ragged edge"
+patch_0388,A=slub;B=;C=stain,slub,stain,0.783,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 34 grey levels darker than the cloth"
+patch_0389,A=hole;B=;C=slub,hole,stain,0.459,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0390,A=slub;B=;C=hole,slub,hole,0.819,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 22) with a sharp ragged edge"
+patch_0391,A=hole;B=;C=slub,hole,ok,0.696,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0392,A=slub;B=;C=hole,slub,hole,0.816,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 22) with a sharp ragged edge"
+patch_0393,A=ok;B=;C=slub,ok,slub,0.486,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0395,A=stain;B=;C=ok,stain,ok,0.658,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0396,A=slub;B=;C=stain,slub,stain,0.944,stain,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: soft dark area with fading edges, 26 grey levels darker than the cloth"
+patch_0397,A=ok;B=;C=slub,ok,slub,0.53,slub,relabelled,Rule R1 (A's typed labels moved down one row). Picture shows: short bright horizontal streak
+patch_0398,A=hole;B=;C=ok,hole,ok,0.889,ok,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: only normal weave and lighting, no mark"
+patch_0399,A=ok;B=;C=stain,ok,hole,0.661,hole,relabelled,"Rule R1 (A's typed labels moved down one row). Picture shows: small, very dark spot (darkest pixel 45) with a sharp ragged edge"
+patch_0404,A=slub;B=;C=broken_end,slub,broken_end,0.506,broken_end,relabelled,Relabelled by eye. Picture shows: thin dark vertical line
+patch_0411,A=stain;B=;C=hole,stain,stain,0.855,stain,kept,"Label is right. Picture shows: soft dark area with fading edges, 40 grey levels darker than the cloth"
+patch_0412,A=ok;B=;C=stain,ok,ok,0.809,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0428,A=slub;B=;C=slub,slub,ok,0.64,slub,kept,Label is right. Picture shows: short bright horizontal streak
+patch_0431,A=stain;B=;C=hole,stain,hole,0.684,hole,relabelled,"Relabelled by eye. Picture shows: small, very dark spot (darkest pixel 21) with a sharp ragged edge"
+patch_0432,A=ok;B=;C=stain,ok,ok,0.627,ok,kept,"Label is right. Picture shows: only normal weave and lighting, no mark"
+patch_0446,A=stain;B=;C=stain,stain,not scored,,,removed,"Same pixels as gold_096 in the gold set, so training on it would leak the test"
