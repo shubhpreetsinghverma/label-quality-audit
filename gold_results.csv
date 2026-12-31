@@ -1,0 +1,4 @@
+label set,patches,macro-F1,recall ok,recall hole,recall stain,recall broken_end,recall slub
+(a) house rule,441,0.868,1.0,1.0,0.579,0.8,0.778
+(b) everyone agreed,300,0.925,1.0,1.0,0.632,0.9,1.0
+(c) my cleaned labels,441,0.929,0.977,1.0,0.737,0.9,0.944
